@@ -20,19 +20,19 @@ All colors MUST be HSL.
     --popover: 0 0% 100%;
     --popover-foreground: 222.2 84% 4.9%;
 
-    /* AtivaRH Brand Colors - Turquoise/Cyan Theme */
-    --primary: 174 72% 56%;
+    /* AtivaRH Brand Colors - Green Theme */
+    --primary: 142 72% 42%;
     --primary-foreground: 0 0% 100%;
-    --primary-light: 174 72% 66%;
-    --primary-dark: 174 72% 46%;
+    --primary-light: 142 72% 55%;
+    --primary-dark: 142 76% 32%;
 
-    --secondary: 174 45% 96%;
-    --secondary-foreground: 174 72% 26%;
+    --secondary: 142 45% 96%;
+    --secondary-foreground: 142 72% 26%;
 
     --muted: 210 40% 96.1%;
     --muted-foreground: 215.4 16.3% 40%;
 
-    --accent: 174 100% 35%;
+    --accent: 142 100% 30%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
@@ -40,18 +40,18 @@ All colors MUST be HSL.
 
     --border: 214.3 31.8% 91.4%;
     --input: 214.3 31.8% 91.4%;
-    --ring: 174 72% 56%;
+    --ring: 142 72% 42%;
 
     --radius: 0.5rem;
 
     /* Gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(174 72% 56%), hsl(174 72% 46%));
-    --gradient-hero: linear-gradient(135deg, hsl(174 72% 56%), hsl(186 85% 45%));
+    --gradient-primary: linear-gradient(135deg, hsl(142 72% 42%), hsl(142 76% 32%));
+    --gradient-hero: linear-gradient(135deg, hsl(142 72% 42%), hsl(160 85% 35%));
     
     /* Shadows */
-    --shadow-soft: 0 2px 8px hsl(174 72% 56% / 0.1);
-    --shadow-medium: 0 4px 16px hsl(174 72% 56% / 0.15);
-    --shadow-large: 0 8px 32px hsl(174 72% 56% / 0.2);
+    --shadow-soft: 0 2px 8px hsl(142 72% 42% / 0.1);
+    --shadow-medium: 0 4px 16px hsl(142 72% 42% / 0.15);
+    --shadow-large: 0 8px 32px hsl(142 72% 42% / 0.2);
 
     /* Transitions */
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -76,10 +76,10 @@ All colors MUST be HSL.
     --popover: 222.2 84% 4.9%;
     --popover-foreground: 210 40% 98%;
 
-    --primary: 174 72% 56%;
+    --primary: 142 70% 45%;
     --primary-foreground: 0 0% 100%;
-    --primary-light: 174 72% 66%;
-    --primary-dark: 174 72% 46%;
+    --primary-light: 142 70% 55%;
+    --primary-dark: 142 70% 35%;
 
     --secondary: 217.2 32.6% 17.5%;
     --secondary-foreground: 210 40% 98%;
@@ -87,7 +87,7 @@ All colors MUST be HSL.
     --muted: 217.2 32.6% 17.5%;
     --muted-foreground: 215 20.2% 65.1%;
 
-    --accent: 174 100% 35%;
+    --accent: 142 100% 35%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 62.8% 30.6%;
@@ -95,14 +95,14 @@ All colors MUST be HSL.
 
     --border: 217.2 32.6% 17.5%;
     --input: 217.2 32.6% 17.5%;
-    --ring: 174 72% 56%;
+    --ring: 142 70% 45%;
 
-    --gradient-primary: linear-gradient(135deg, hsl(174 72% 56%), hsl(174 72% 46%));
-    --gradient-hero: linear-gradient(135deg, hsl(174 72% 56%), hsl(186 85% 45%));
+    --gradient-primary: linear-gradient(135deg, hsl(142 70% 45%), hsl(142 70% 35%));
+    --gradient-hero: linear-gradient(135deg, hsl(142 70% 45%), hsl(160 80% 40%));
     
-    --shadow-soft: 0 2px 8px hsl(174 72% 56% / 0.2);
-    --shadow-medium: 0 4px 16px hsl(174 72% 56% / 0.25);
-    --shadow-large: 0 8px 32px hsl(174 72% 56% / 0.3);
+    --shadow-soft: 0 2px 8px hsl(142 70% 45% / 0.2);
+    --shadow-medium: 0 4px 16px hsl(142 70% 45% / 0.25);
+    --shadow-large: 0 8px 32px hsl(142 70% 45% / 0.3);
 
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
